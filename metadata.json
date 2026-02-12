@@ -1,0 +1,8 @@
+{
+  "name": "KEVIN AI Interface",
+  "description": "A professional, voice-activated AI assistant dashboard for Kevin Tech Studios, featuring real-time conversational capabilities and system diagnostics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
